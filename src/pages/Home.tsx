@@ -56,6 +56,23 @@ const Home = () => {
           </p>
         </section>
 
+        {/* Main Action Cards */}
+        <section className="grid md:grid-cols-2 gap-6">
+          <ActionCard
+            icon={MessageSquare}
+            title="Chat Assistant"
+            description="Get instant answers to your farming questions with AI-powered assistance"
+            onClick={() => navigate('/chat')}
+            gradient
+          />
+          <ActionCard
+            icon={Scan}
+            title="Disease Predictor"
+            description="Upload plant images to detect diseases and get treatment recommendations"
+            onClick={() => navigate('/disease')}
+          />
+        </section>
+
         {/* Weather Card */}
         <Card className="shadow-lg hover:shadow-xl transition-shadow">
           <CardHeader>
@@ -118,23 +135,6 @@ const Home = () => {
             </Button>
           </CardContent>
         </Card>
-
-        {/* Main Action Cards */}
-        <section className="grid md:grid-cols-2 gap-6 mt-8">
-          <ActionCard
-            icon={MessageSquare}
-            title="Chat Assistant"
-            description="Get instant answers to your farming questions with AI-powered assistance"
-            onClick={() => navigate('/chat')}
-            gradient
-          />
-          <ActionCard
-            icon={Scan}
-            title="Disease Predictor"
-            description="Upload plant images to detect diseases and get treatment recommendations"
-            onClick={() => navigate('/disease')}
-          />
-        </section>
       </div>
     </div>
   );
